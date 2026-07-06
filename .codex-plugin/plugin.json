@@ -1,6 +1,6 @@
 {
   "name": "postgres",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Dedicated PostgreSQL expert plugin covering operations, monitoring, replication and high availability, engineering, infrastructure, cloud platforms, and security across self-managed PostgreSQL, managed cloud services, and common extensions.",
   "author": {
     "name": "Christopher Huffman",

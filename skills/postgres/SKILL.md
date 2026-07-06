@@ -1,6 +1,6 @@
 ---
 name: postgres
-description: "Comprehensive PostgreSQL expert and router covering operations, monitoring, replication/high availability, engineering, infrastructure, cloud, and security across self-managed PostgreSQL, RDS/Aurora, Cloud SQL, Azure Database for PostgreSQL, Supabase, Neon, and common extensions. Use when Codex needs PostgreSQL, Postgres, psql, pg_dump, pg_restore, SQL tuning, DBA, database administration, or cross-cutting PostgreSQL guidance."
+description: "Comprehensive PostgreSQL expert and router covering operations, monitoring, replication/high availability, engineering, infrastructure, cloud, and security across self-managed PostgreSQL, RDS/Aurora, Cloud SQL, Azure Database for PostgreSQL, Supabase, Neon, and common extensions. Use for PostgreSQL, Postgres, psql, pg_dump, pg_restore, SQL tuning, DBA, database administration, or cross-cutting PostgreSQL guidance."
 ---
 
 # PostgreSQL Expert Router
@@ -16,6 +16,8 @@ Act as the top-level PostgreSQL expert and route deep work to the specialized sk
 5. Separate self-managed behavior from managed-service restrictions.
 
 When the user gives only a symptom, avoid jumping to a fix. PostgreSQL usually leaves evidence in one of five places: wait events, statistics views, execution plans, logs, or control-plane metrics. Start with the cheapest source and only ask for invasive tests when the read-only path is exhausted.
+
+All SQL under `scripts/` in this plugin is read-only diagnostics, safe to run against production with an appropriately privileged role. Anything that changes state (DDL, `VACUUM`, config changes, `EXPLAIN ANALYZE` on writes) is proposed in the response, never hidden inside a script.
 
 ## Routing Table
 

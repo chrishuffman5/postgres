@@ -9,7 +9,7 @@
     {
       "name": "postgres",
       "description": "Dedicated PostgreSQL expert plugin: operations, monitoring, replication and HA, engineering, infrastructure, cloud, and security.",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "source": {
         "source": "url",
         "url": "https://github.com/chrishuffman5/postgres.git"
