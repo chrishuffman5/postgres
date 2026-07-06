@@ -1,7 +1,7 @@
 {
   "name": "postgres",
   "description": "Dedicated PostgreSQL expert plugin covering the full scope of database management: operations, monitoring, replication and high availability, engineering, infrastructure, cloud offerings, and security/authentication across self-managed PostgreSQL and managed cloud platforms.",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "author": {
     "name": "Christopher Huffman",
     "email": "chrishuffman85@gmail.com"
